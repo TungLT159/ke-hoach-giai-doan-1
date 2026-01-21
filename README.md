@@ -1,5 +1,7 @@
 # ke-hoach-giai-doan-1
-content = """# GIAI ĐOẠN 1 – NỀN TẢNG (FOUNDATION PHASE)
+# GIAI ĐOẠN 1 – NỀN TẢNG (FOUNDATION PHASE)
+## Sơ đồ kiến trúc tổng thể (Module Diagram)
+<img width="494" height="770" alt="Ảnh màn hình 2026-01-21 lúc 8 52 07 CH" src="https://github.com/user-attachments/assets/15cc740c-ea2b-45f3-ad8d-6f582338ec3f" />
 
 ## Tổng quan
 - Thời gian: ~18 ngày (4 tuần)
@@ -111,8 +113,3 @@ content = """# GIAI ĐOẠN 1 – NỀN TẢNG (FOUNDATION PHASE)
 - [ ] Build tự động
 """
 
-path = "/mnt/data/Giai_doan_1_Ke_hoach_phat_trien_game.md"
-with open(path, "w", encoding="utf-8") as f:
-    f.write(content)
-
-path
